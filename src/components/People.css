@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+img{
+    max-height: 40vh;
+}
+.card{
+    display: inline-block;
+    justify-content: space-around;
+    border:solid 2px;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 20px;
+    text-align: center;
+    font-family: 'Oswald';
+}
+.card img{
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.name{
+    font-size: 24px;
+    float: initial;
+}
+
+.age{
+    float: inline-start;
+    font-size: 20px;
+}
+
+.gender{
+    float: right;
+}
+
+.card .gender img{
+    max-height: 3vh;
+    border: none;
+    border-radius: 0px;
+    width: auto;
+    height: auto;
+}
